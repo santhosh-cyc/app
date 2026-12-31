@@ -1,5 +1,5 @@
-name: rainwater_calculator
-description: "A new Flutter project."
+name: grandparentbox
+description: "A cozy place to preserve family stories and memories."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
@@ -30,7 +30,11 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  flutter_svg: ^2.5.1
+  just_audio: ^0.10.6
   material_ui: ^1.14.0
+  path_provider: ^2.1.7
+  record: ^7.2.0
   shared_preferences: ^2.5.3
 
 dev_dependencies:
@@ -59,6 +63,9 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+  assets:
+    - assets/grandparentbox_logo.svg
 
   # To add assets to your application, add an assets section, like this:
   # assets:

@@ -1,11 +1,11 @@
 {
-    "name": "rainwater_calculator",
-    "short_name": "rainwater_calculator",
+    "name": "GrandparentBox",
+    "short_name": "GrandparentBox",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#FAF6F0",
+    "theme_color": "#AA604A",
+    "description": "A cozy place to preserve family stories and memories.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

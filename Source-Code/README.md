@@ -1,20 +1,24 @@
-# Source-Code/
+# GrandparentBox
 
-The Flutter application lives here. All `flutter` commands run from this folder.
+A cozy place to preserve grandparents’ stories, recipes, traditions, and family memories.
+
+## Included
+
+- A warm home screen with story prompts and recently saved memories.
+- A searchable story box with filters for family members.
+- A guided memory form with writing prompts.
+- A family circle for keeping contributors together.
+- Local persistence on the current device using shared preferences.
+
+The starter stories are sample content. Memories written in the app are saved locally on the device; cloud sync and audio recording are not included yet.
+
+## Run
+
+Run all Flutter commands from this folder.
 
 ```powershell
-cd Source-Code
 flutter pub get
-flutter run -d chrome --web-port=8080
-flutter run            # Android device / emulator
+flutter run -d <device>
 flutter build apk --release
-```
-
-## Starting a new project here
-
-If this folder is empty, scaffold the app in place:
-
-```powershell
-flutter create . --project-name <your_app> --org com.example --platforms=android,web
 ```
 
